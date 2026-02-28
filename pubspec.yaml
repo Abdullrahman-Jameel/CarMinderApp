@@ -1,0 +1,76 @@
+name: carminder
+description: A new Flutter project.
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI & Navigation
+  go_router: ^14.6.0
+  intl: ^0.19.0
+  google_fonts: ^6.2.0
+  cupertino_icons: ^1.0.2
+
+  # State Management (Modern)
+  riverpod: ^2.4.0
+  flutter_riverpod: ^2.4.0
+  riverpod_generator: ^2.3.0
+
+  # Database (Type-safe SQLite)
+  drift: ^2.14.0
+  sqlite3_flutter_libs: ^0.5.0
+
+  # Voice & Audio
+  speech_to_text: ^6.6.0
+  permission_handler: ^11.4.0
+
+  # AI/LLM Integration
+  google_generative_ai: ^0.4.2
+
+  # HTTP & Networking
+  dio: ^5.3.1
+
+  # Image & Media
+  image_picker: ^1.0.4
+  cached_network_image: ^3.3.0
+
+  # Local Notifications
+  flutter_local_notifications: ^18.0.1
+  flutter_timezone: ^4.1.1
+
+  # Utils
+  equatable: ^2.0.5
+  json_serializable: ^6.7.1
+  path_provider: ^2.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Code Generation
+  build_runner: ^2.4.6
+  drift_dev: ^2.14.0
+
+flutter:
+
+  uses-material-design: true
+
+  assets:
+    - assets/logo.png
+    - assets/Profile.jpg
+    - assets/spa.png
+    - assets/battery.png
+    - assets/insur.png
+    - assets/Oil.png
+    - assets/car_service.png
+    - assets/car_icon.png
+    - assets/tire.png
+    - assets/reminders.png
+    - assets/records.png
+    - assets/Home.png
+    - assets/Ac.png
